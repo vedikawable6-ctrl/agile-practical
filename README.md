@@ -1,2 +1,2 @@
 # agile-practical
-1st agile practical
+first agile practical
